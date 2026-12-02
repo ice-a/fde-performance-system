@@ -1,0 +1,58 @@
+{
+  "name": "open-performance-ledger",
+  "version": "1.0.0",
+  "private": false,
+  "description": "面向多领域、多部门的可配置绩效与工作量台账",
+  "license": "MIT",
+  "author": "Open Performance Ledger Contributors",
+  "keywords": [
+    "performance-management",
+    "workload-ledger",
+    "vue",
+    "express",
+    "json-storage"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n WEB,API -c cyan,magenta \"vite --host 0.0.0.0\" \"node --watch server/index.js\"",
+    "dev:web": "vite --host 0.0.0.0",
+    "dev:api": "node --watch server/index.js",
+    "build": "vite build",
+    "check": "npm run build",
+    "prepack": "npm run build",
+    "start": "node server/index.js",
+    "migrate:json": "node scripts/migrate-to-json.js",
+    "legacy:import": "node scripts/legacy/import-history.js"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "express": "^5.1.0",
+    "vue": "^3.5.21",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "vite": "^7.1.7",
+    "xlsx": "^0.18.5"
+  },
+  "files": [
+    "dist",
+    "server",
+    "shared",
+    "src",
+    "scripts",
+    "index.html",
+    "docs",
+    "data/README.md",
+    ".env.example",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md"
+  ]
+}

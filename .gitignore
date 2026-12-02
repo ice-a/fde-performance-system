@@ -1,0 +1,14 @@
+node_modules/
+dist/
+server/data/*.db
+server/data/*.db-*
+.env
+.DS_Store
+
+# Runtime JSON data may contain personal or confidential business information.
+/data/*
+!/data/README.md
+
+# Local migration sources and generated backups.
+/data/legacy/
+/data/backups/
